@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=65.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "language-translation-tool"
+version = "0.1.0"
+description = "Modular Python language translation engine with Auto-detect, TTS playback, clipboard fallback, session history, and an HCI-focused Streamlit UI."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "streamlit>=1.35.0",
+]
+
+[project.optional-dependencies]
+extras = [
+    "gTTS>=2.5.0",
+    "pyperclip>=1.8.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["translation_engine*"]
